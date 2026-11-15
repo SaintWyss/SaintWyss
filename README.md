@@ -98,8 +98,8 @@
 </p>
 
 <p>
-  <b>🐧 Linux & Development Environment</b><br/>
-  Linux · Bash · SSH · Git · Docker · CLI Tools
+  <b>🐧 Linux, DevOps &amp; Infrastructure</b><br/>
+  Linux · Bash · SSH · Git · Docker · GitHub Actions · CI/CD · CLI Tools
 </p>
 
 <p>
@@ -120,11 +120,6 @@
 <p>
   <b>🧠 AI Engineering</b><br/>
   Retrieval-Augmented Generation (RAG) · LLM Integration · Embeddings · Hybrid Search · AI Agents
-</p>
-
-<p>
-  <b>🚀 DevOps &amp; Infrastructure</b><br/>
-  Docker · GitHub Actions · CI/CD · Linux · Git
 </p>
 
 <p>
@@ -170,17 +165,19 @@
 </tr>
 </table>
 
-<h4>Architecture at a Glance</h4>
+<h4>Wyss Console · Architecture at a Glance</h4>
 
 ```mermaid
-flowchart TD
-    UI["Svelte 5 / TypeScript UI"] -->|"Typed Tauri commands"| Core["Rust / Tauri 2 Desktop Core"]
+flowchart LR
+    UI["Svelte UI"] -->|"Typed Tauri commands"| Core["Rust / Tauri 2"]
     Core --> Host["Terminal Host"]
     Host --> PTY["Linux PTY"]
-    Host --> Helper["Screen Helper"]
-    Core --> P1["P1 Control Authority"]
-    Core -. "Guarded capabilities" .-> P2["F8 / P2 Authority"]
+    Host --> Screen["Screen Helper"]
+    Core --> P1["P1 Authority"]
+    Core -. "Guarded access" .-> P2["F8 / P2 Authority"]
 ```
+
+---
 
 
 <table>
@@ -211,20 +208,21 @@ flowchart TD
 </tr>
 </table>
 
-<h4>Architecture at a Glance</h4>
+<h4>RAG Corp · Architecture at a Glance</h4>
 
 ```mermaid
-flowchart TD
-    Docs["Documents"] --> Process["Parsing & Embeddings"]
-    Process --> Store[("PostgreSQL + pgvector")]
-    UI["Next.js Client"] --> API["FastAPI"]
-    API --> Access["Tenant-Scoped Access Control"]
-    Access --> Retrieve["Hybrid Retrieval"]
+flowchart LR
+    Docs["Documents"] --> Process["Parse + Embed"]
+    Process --> Store[("PostgreSQL / pgvector")]
+    UI["Next.js"] --> API["FastAPI"]
+    API --> Guard["Tenant Access"]
+    Guard --> Retrieve["Hybrid Retrieval"]
     Store --> Retrieve
-    Retrieve --> Rank["Ranking & Context"]
-    Rank --> LLM["LLM Generation"]
-    LLM --> Answer["Answer + Source Citations"]
+    Retrieve --> Rank["Reranking"]
+    Rank --> Answer["LLM + Source Citations"]
 ```
+
+---
 
 
 <table>
@@ -258,12 +256,12 @@ flowchart TD
 </tr>
 </table>
 
-<h4>Architecture at a Glance</h4>
+<h4>Sobremesa · Architecture at a Glance</h4>
 
 ```mermaid
-flowchart TD
-    UI["Jetpack Compose UI"] --> App["Android App / ViewModels"]
-    App --> Domain["Pure Kotlin Domain / Card Rules"]
+flowchart LR
+    UI["Jetpack Compose"] --> App["Android App / ViewModels"]
+    App --> Domain["Kotlin Domain Rules"]
     App --> Repo["Data Repositories"]
     Repo --> DB[("Room / SQLite")]
     App --> Transfer["JSON Import / Export"]
@@ -292,9 +290,10 @@ flowchart TD
   <li><b>🧪 Quality Gates</b> — Use automated testing, API contracts, code review, and CI/CD checks to catch regressions early.</li>
 </ul>
 
-<h2>🎓 Research &amp; Recognition</h2>
+<h2>🎓 Experience, Research &amp; Recognition</h2>
 
 <ul>
+  <li><b>Cybersecurity Fellow — Current:</b> Ongoing cybersecurity fellowship, with an interest in application security and defensive engineering.</li>
   <li><b>Research Assistant — GIESIN, UTN FRRe:</b> Applied AI for education, including retrieval-based analysis and traceable evidence from classroom observations.</li>
   <li><b>CoNaIISI 2025:</b> Recognition for research on AI-assisted analysis of observations in the flipped classroom model.</li>
   <li><b>Teaching Assistant:</b> Algorithms and Data Structures at UTN FRRe.</li>
@@ -304,7 +303,17 @@ flowchart TD
 ---
 
 <p align="left">
-  <b>Interested in backend engineering, applied AI, cybersecurity, and building reliable software.</b><br/>
-  Explore my repositories or connect with me on
-  <a href="https://www.linkedin.com/in/santiago-vicente-scacciaferro-wyss-48b69a223/">LinkedIn</a>.
+  <b>Open to junior software engineering opportunities</b>
+  in backend development, applied AI, and security-oriented software engineering.
+</p>
+
+<p align="left">
+  I enjoy solving real-world problems, designing maintainable systems,
+  and turning technical ideas into working software.
+</p>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/santiago-vicente-scacciaferro-wyss-48b69a223/"><b>Connect on LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:sanv.swyss@gmail.com"><b>Contact me</b></a>
 </p>
