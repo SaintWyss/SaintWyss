@@ -24,7 +24,6 @@
   <img src="https://img.shields.io/badge/Testing%20%26%20Observability-007ACC?style=flat-square&logo=githubactions&logoColor=white" alt="Testing and Observability" />
 </p>
 
----
 
 <table>
 <tr>
@@ -131,8 +130,6 @@
 </tr>
 </table>
 
----
-
 <h2>🚀 Featured Engineering Projects</h2>
 
 <table>
@@ -177,8 +174,6 @@ flowchart LR
     Core -. "Guarded access" .-> P2["F8 / P2 Authority"]
 ```
 
----
-
 
 <table>
 <tr>
@@ -221,8 +216,6 @@ flowchart LR
     Retrieve --> Rank["Reranking"]
     Rank --> Answer["LLM + Source Citations"]
 ```
-
----
 
 
 <table>
@@ -299,8 +292,6 @@ flowchart LR
   <li><b>Teaching Assistant:</b> Algorithms and Data Structures at UTN FRRe.</li>
   <li><b>HackLab 2025:</b> Top-five overall finish in a cybersecurity CTF competition.</li>
 </ul>
-
----
 
 <p align="left">
   <b>Open to junior software engineering opportunities</b>
